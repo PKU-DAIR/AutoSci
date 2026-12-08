@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 161 1056 1056" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">AutoSci 机器人</title>
+  <defs>
+    <path id="lamp-shape" d="M826 242h54v40h41v46h-41v39h-54v-39h-42v-46h42z"/>
+    <g id="open-eye-art">
+      <path fill="#67efc3" d="M20 0H183L163 169H0Z"/>
+      <path fill="#effff8" d="M20 0H64L59 44H15Z"/>
+      <path fill="#12172e" d="M50 45H90L80 133H40Z"/>
+    </g>
+  </defs>
+  <style>
+    .reel { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .reel { display: inline; }
+      .still { display: none; }
+    }
+  </style>
+
+  <g id="antenna">
+    <path fill="#12172e" d="M812 228h81v40h42v74h-42v38h-24l-6 64-67-8 4-39h19l2-17h-9v-38h-42v-74h42z"/>
+    <use class="still" href="#lamp-shape" fill="#ffc451"/>
+    <g class="reel">
+      <use href="#lamp-shape" fill="#ffc451">
+        <set attributeName="fill" to="#735638" begin="0s" dur="180ms"/>
+        <set attributeName="fill" to="#c88a39" begin="180ms" dur="180ms"/>
+        <set attributeName="fill" to="#ffe5a6" begin="360ms" dur="140ms"/>
+      </use>
+    </g>
+  </g>
+
+  <g id="housing">
+    <path fill="#12172e" d="
+      M514 363l173 17v27l242 34v34l35 4-3 39 42 6-5 48 35 4-6 82
+      -28 280-31 12-9 73-33 7-6 39-49 6-5 25h-44l-5 25h-47l-4 21
+      -463-50 3-31-57-8 1-28-43-6 4-31-33-5 5-56-18-5 16-114-15-3
+      22-168 21 2 19-113 30 3 7-51 37 4 7-39 42 4 4-37 54 5 6-36 95 9z"/>
+    <path fill="#606cc0" d="
+      M665 448 L902 473 899 517 936 520 934 557 973 561 970 608 994 611
+      989 672 961 933 923 941 918 1008 889 1010 887 1049 837 1048
+      834 1077 788 1076 786 1101 746 1101 744 1117 338 1072 344 1015 Z"/>
+    <path fill="#9da7f6" d="
+      M520 407 L671 421 668 448 869 470 861 539 894 542 888 597 855 596
+      798 1011 775 1012 770 1052 734 1050 730 1081 279 1030 281 1003
+      240 999 243 972 211 967 218 918 195 915 240 617 254 618 265 540
+      300 544 307 490 359 495 365 457 419 462 424 423 517 431 Z"/>
+    <path fill="#cddaff" d="M520 407 L671 421 663 495 482 478 475 528 382 518 376 554 300 545 307 490 359 495 365 457 419 462 424 423 517 431 Z"/>
+  </g>
+
+  <g id="screen">
+    <path fill="#20264b" d="M315 582l448 48-4 38 37 4-42 296-25-2-5 37-466-58 7-49-26-3 37-259 31 3z"/>
+    <!-- 五张定格共用同一坐标系；set 只切换可见帧。 -->
+    <g id="left-eye" transform="matrix(1 .105 0 1 294 677)">
+      <use class="still" href="#open-eye-art"/>
+      <g class="reel" fill="#67efc3">
+        <g id="eye-open">
+          <use href="#open-eye-art"/>
+          <set attributeName="display" to="none" begin="660ms" dur="315ms"/>
+        </g>
+        <g id="eye-lowering" display="none">
+          <path d="M16 37H183L167 167H0Z"/>
+          <path fill="#12172e" d="M48 57H88L80 133H40Z"/>
+          <set attributeName="display" to="inline" begin="660ms;930ms" dur="45ms"/>
+        </g>
+        <g id="eye-half" display="none">
+          <path d="M11 80H183L172 164H0Z"/>
+          <path fill="#12172e" d="M43 100H83L80 133H40Z"/>
+          <set attributeName="display" to="inline" begin="705ms;885ms" dur="45ms"/>
+        </g>
+        <g id="eye-narrow" display="none">
+          <path d="M6 113H183L177 160H0Z"/>
+          <set attributeName="display" to="inline" begin="750ms;840ms" dur="45ms"/>
+        </g>
+        <g id="eye-closed" display="none">
+          <path d="M3 133H183L180 159H0Z"/>
+          <set attributeName="display" to="inline" begin="795ms" dur="45ms"/>
+        </g>
+      </g>
+    </g>
+    <g id="right-eye" transform="matrix(1 .105 -.12 1 559 704)">
+      <path fill="#67efc3" d="M0 0h45v-39h123v37h25v169h-28v40H42v-39H0z"/>
+      <rect width="45" height="43" fill="#effff8"/>
+      <rect x="45" y="43" width="39" height="128" fill="#12172e"/>
+    </g>
+  </g>
+
+  <g id="right-ear">
+    <path fill="#12172e" d="M912 686l154-36-1 35 28 2-22 225-22 5-2 30-26 5-1 17-143 33 2-50-31 3 29-236 31-5z"/>
+    <path fill="#606cc0" d="M920 721l134-27-23 224-136 22z"/>
+    <path fill="#9da7f6" d="M920 721l134-27-18 174-135 15z"/>
+  </g>
+</svg>

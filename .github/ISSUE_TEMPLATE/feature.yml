@@ -1,0 +1,23 @@
+name: "公开功能建议 / Public feature request"
+description: "描述想完成的事。 Describe what you would like to do."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **标题、正文和附件均公开。 / Anyone can read the title, description and attachments.**
+
+        请用公开或虚构场景举例，涉及未发表手稿、实验日志或账号报错请走[站内私密反馈](https://autosci.pkudair.site)。 / Use a public or fictional example and send unpublished work, experiment logs or account errors through [private in-app feedback](https://autosci.pkudair.site).
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "使用场景与期望结果 / Use case and desired outcome"
+      placeholder: "选择公开题目时，我想按所需设备筛选，以便找到能在实验室运行的题目。 / When choosing a public problem, I want to filter by equipment so I can find one my lab can run."
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "公开确认 / Publication consent"
+      options:
+        - label: "我已检查标题、正文和附件，并同意公开。 / I reviewed the title, description and attachments and agree to share them publicly."
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "站内私密反馈 / Private feedback"
+    url: https://autosci.pkudair.site
+    about: "涉及课题、日志或账号？请用站内反馈按钮。 For research data, logs or account problems, use in-app feedback."
+  - name: "社区问答 / GitHub Discussions"
+    url: https://github.com/PKU-DAIR/AutoSci/discussions
+    about: "公开提问、交流研究方法。 Ask questions and share public workflows."
+  - name: "使用文档 / User guide"
+    url: https://docs.autosci.pkudair.site
+    about: "查看中英文入门指南。 Read the getting-started guide in Chinese or English."

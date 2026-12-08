@@ -1,0 +1,40 @@
+name: "公开缺陷 / Public bug report"
+description: "用公开样例说明异常。 Report a bug using a public example."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **标题、正文和附件均公开。 / Anyone can read the title, description and attachments.**
+
+        未发表手稿、实验日志和账号报错请走[站内私密反馈](https://autosci.pkudair.site)，请勿提交凭证。 / For unpublished manuscripts, experiment logs or account errors, use [private in-app feedback](https://autosci.pkudair.site) and omit credentials.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "影响模块 / Affected area"
+      options:
+        - "网页研究空间 / Web research space"
+        - "本地客户端 / AutoSci Bridge"
+        - "公开题目 / Public problems"
+        - "文档 / Documentation"
+        - "其他或不确定 / Other or unsure"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "公开复现步骤 / Steps to reproduce with a public example"
+      description: "写出操作、预期和实际结果。 Include the steps, expected result and actual result."
+      placeholder: "打开英文文档，切换到中文，预期停留在同一章，实际回到首页。 / Switching the guide to Chinese takes me to the homepage instead of the same chapter."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "版本或公开题号（选填） / Version or public problem ID (optional)"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "隐私确认 / Privacy check"
+      options:
+        - label: "我已检查标题、正文和附件，所有内容均可公开。 / I checked the title, description and attachments and can share all of them publicly."
+          required: true
