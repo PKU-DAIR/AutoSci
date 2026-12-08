@@ -30,12 +30,12 @@ Chat tools forget your context the moment you close a tab; coding agents run scr
 
 ---
 
-## Which Version Are You Looking For?
+## AutoSci Platform & Open-Source Project
 
-| Track | Status | What It Is | Entry |
+| Project | Status | What It Is | Entry |
 |---|---|---|---|
-| **AutoSci Web Platform (v2)** | **Active** | Cloud Personal Research Agent with persistent research space, Research Tree, live LaTeX/PDF preview, and remote compute integration | [autosci.pkudair.site](https://autosci.pkudair.site) · [Docs](https://docs.autosci.pkudair.site) · [Research](https://autosci.pkudair.site/research) |
-| **AutoSci Paper Baseline (v1)** | **Frozen (`MIT`)** | Local Markdown Wiki & skill suite (`SciMem`, `SciFlow`, `SciDAG`, `SciEvolve`) accompanying [arXiv:2605.31468](https://arxiv.org/abs/2605.31468) | [`paper` branch](https://github.com/PKU-DAIR/AutoSci/tree/paper) · [`arxiv-v1` tag](https://github.com/PKU-DAIR/AutoSci/tree/arxiv-v1) |
+| **AutoSci Web Platform** *(New)* | **Active** | Cloud Personal Research Agent with persistent research space, Research Tree, live LaTeX/PDF preview, and remote compute integration | [autosci.pkudair.site](https://autosci.pkudair.site) · [Docs](https://docs.autosci.pkudair.site) · [Research](https://autosci.pkudair.site/research) |
+| **AutoSci Open-Source Project** | **Open-Source (`MIT`)** | Local Markdown Wiki & skill suite (`SciMem`, `SciFlow`, `SciDAG`, `SciEvolve`) accompanying [arXiv:2605.31468](https://arxiv.org/abs/2605.31468) | [`paper` branch](https://github.com/PKU-DAIR/AutoSci/tree/paper) · [`arxiv-v1` tag](https://github.com/PKU-DAIR/AutoSci/tree/arxiv-v1) |
 
 ---
 
@@ -63,6 +63,15 @@ Chat tools forget your context the moment you close a tab; coding agents run scr
 ## Citation
 
 If AutoSci is helpful in your research, please cite our paper ([arXiv:2605.31468](https://arxiv.org/abs/2605.31468)):
+
+**Authors**: Weitong Qian, Beicheng Xu, Zhongao Xie, Bowen Fan, Guozheng Tang, …, Xupeng Miao, Bin Cui
+
+<details>
+<summary>Full author list</summary>
+
+Weitong Qian, Beicheng Xu, Zhongao Xie, Bowen Fan, Guozheng Tang, Jiale Chen, Xinzhe Wu, Mingtian Yang, Chenyang Di, Jiajun Li, Lingching Tung, Peichao Lai, Yifei Xia, Ziyi Guo, Yanwei Xu, Yanzhao Qin, Shaoduo Gan, Xupeng Miao, Bin Cui
+
+</details>
 
 ```bibtex
 @misc{qian2026autosci,
