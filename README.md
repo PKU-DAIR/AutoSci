@@ -43,11 +43,20 @@ Chat tools forget your context the moment you close a tab; coding agents run scr
 
 - **Public bugs & feature ideas**: Open an issue in [GitHub Issues](https://github.com/PKU-DAIR/AutoSci/issues/new/choose) using reproducible public examples.
 - **Unpublished manuscripts, lab logs & account issues**: Use the private feedback button inside [autosci.pkudair.site](https://autosci.pkudair.site) so research data never leaves your workspace publicly.
-- **Discussions & user group**: Join [GitHub Discussions](https://github.com/PKU-DAIR/AutoSci/discussions) for open Q&A, or scan the Feishu QR code below (valid until 2027/12/08) to join the AutoSci user group:
+- **Discussions & user groups**: Join [GitHub Discussions](https://github.com/PKU-DAIR/AutoSci/discussions) for open Q&A, or scan a QR code below to join a user group.
 
-<p align="center">
-  <img src="assets/feishu-group-qr.png" width="200" alt="AutoSci Feishu User Group QR Code">
-</p>
+<table align="center">
+  <thead>
+    <tr><th scope="col">Feishu User Group</th><th scope="col">WeChat Group 4</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/feishu-group-qr.png" width="200" alt="QR code for the Feishu User Group"></td>
+      <td align="center"><img src="assets/wechat-group-qr.png" width="200" alt="QR code for WeChat Group 4"></td>
+    </tr>
+    <tr><td align="center">valid until 2027-12-08</td><td align="center">valid until 2026-12-15</td></tr>
+  </tbody>
+</table>
 
 ---
 
