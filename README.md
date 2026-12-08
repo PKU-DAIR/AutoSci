@@ -64,15 +64,6 @@ Chat tools forget your context the moment you close a tab; coding agents run scr
 
 If AutoSci is helpful in your research, please cite our paper ([arXiv:2605.31468](https://arxiv.org/abs/2605.31468)):
 
-**Authors**: Weitong Qian, Beicheng Xu, Zhongao Xie, Bowen Fan, Guozheng Tang, …, Xupeng Miao, Bin Cui
-
-<details>
-<summary>Full author list</summary>
-
-Weitong Qian, Beicheng Xu, Zhongao Xie, Bowen Fan, Guozheng Tang, Jiale Chen, Xinzhe Wu, Mingtian Yang, Chenyang Di, Jiajun Li, Lingching Tung, Peichao Lai, Yifei Xia, Ziyi Guo, Yanwei Xu, Yanzhao Qin, Shaoduo Gan, Xupeng Miao, Bin Cui
-
-</details>
-
 ```bibtex
 @misc{qian2026autosci,
   title         = {AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle},
