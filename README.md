@@ -67,10 +67,11 @@ If AutoSci is helpful in your research, please cite our paper ([arXiv:2605.31468
 ```bibtex
 @misc{qian2026autosci,
   title         = {AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle},
-  author        = {Qian, Chen and others},
+  author        = {Weitong Qian and Beicheng Xu and Zhongao Xie and Bowen Fan and Guozheng Tang and Jiale Chen and Xinzhe Wu and Mingtian Yang and Chenyang Di and Jiajun Li and Lingching Tung and Peichao Lai and Yifei Xia and Ziyi Guo and Yanwei Xu and Yanzhao Qin and Shaoduo Gan and Xupeng Miao and Bin Cui},
   year          = {2026},
   eprint        = {2605.31468},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.AI}
+  primaryClass  = {cs.AI},
+  doi           = {10.48550/arXiv.2605.31468}
 }
 ```
