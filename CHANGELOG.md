@@ -1,10 +1,20 @@
 # Changelog
 
-All notable changes to OmegaWiki will be documented in this file.
+All notable changes to AutoSci will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
+
+## [1.5.0] - 2026-12-09
+
+### Added
+
+- SciEvolve workflows can run on a schedule, sense failures automatically, and detect recurring patterns.
+- Structured evidence attributes, claim resolution, and the `verify-claims` CLI support checking manuscript claims against wiki evidence.
+- The `/rebuttal` skill tracks structured reviewer concerns.
+- Knowledge graph edges support an opt-in trust gate for writes and edge quarantine.
+- SciEvolve and SciDAG skills have Chinese translations and a test for parity with the English skills.
 
 ## [1.4.0] - 2026-05-18
 
