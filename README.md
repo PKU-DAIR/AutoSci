@@ -53,7 +53,7 @@ Chat tools forget your context the moment you close a tab; coding agents run scr
     <tr>
       <td align="center"><img src="assets/feishu-group-qr.png" width="200" alt="QR code for the Feishu User Group"></td>
     </tr>
-    <tr><td align="center">permanently valid</td></tr>
+    <tr><td align="center">valid until 2027-12-08</td></tr>
   </tbody>
 </table>
 
